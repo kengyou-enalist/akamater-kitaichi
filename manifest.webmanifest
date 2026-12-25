@@ -1,0 +1,25 @@
+{
+  "name": "アカマター 期待値算出アプリ",
+  "short_name": "アカマター",
+  "description": "アカマター アカマター 期待値算出アプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3c93f",
+  "theme_color": "#f3c93f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
